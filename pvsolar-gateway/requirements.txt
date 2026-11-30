@@ -6,7 +6,7 @@ click>=8.0
 
 # Modbus
 pymodbus>=3.0.0
-umodbus>=1.0.0
+umodbus>=1.0.4
 
 # MQTT
 paho-mqtt>=1.6.0
