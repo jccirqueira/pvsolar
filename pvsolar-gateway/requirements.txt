@@ -26,7 +26,7 @@ python-multipart>=0.0.6
 # Security
 cryptography>=41.0.0
 bcrypt>=4.0.0
-pyjwt>=2.8.0
+pyjwt>=2.15.1
 
 # Cloud (Premium)
 # boto3>=1.28.0          # AWS IoT Core
